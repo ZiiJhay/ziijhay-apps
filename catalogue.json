@@ -73,7 +73,7 @@
         {
             "apkSizeBytes": 150077,
             "description": "ZiiJhay Hub is the front door for all of ZiiJhay's apps. It lists every app he has made, explains what each one is for in simple words, shows a step-by-step guide for each, and keeps them up to date \u2014 when a newer version of an app comes out, the Hub shows you what is new and offers the update.",
-            "downloadUrl": "https://github.com/ZiiJhay/ziijhay-apps/releases/download/hub-v0.2/ZiiJhayHub.apk",
+            "downloadUrl": "https://github.com/ZiiJhay/ziijhay-apps/releases/download/hub-v0.3/ZiiJhayHub.apk",
             "id": "ziijhayhub",
             "minAndroid": "8.0",
             "name": "ZiiJhay Hub",
@@ -84,7 +84,7 @@
                 "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/hub-3.png",
                 "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/hub-4.png"
             ],
-            "sha256": "8925022928fb66ecc378e57b420488f8d9783e443264522b98eebc0baa98f1a4",
+            "sha256": "694544b98107264dd1ea852f634f9fd79f6289f558d7894f75aff4ec9896633e",
             "tagline": "All of ZiiJhay's apps in one place.",
             "tutorial": [
                 "Open ZiiJhay Hub and browse the app list.",
@@ -92,9 +92,9 @@
                 "Tap Install to download the app, or Open if you already have it.",
                 "When an update is ready, the app shows an Update found card \u2014 tap Download and install, or Skip for now."
             ],
-            "versionCode": 2,
-            "versionName": "0.2",
-            "whatsNew": "Install without prompts with Shizuku or root, safer downloads with file checks, app screenshots, and a feedback button.",
+            "versionCode": 3,
+            "versionName": "0.3",
+            "whatsNew": "A Check for updates button in Settings and a Refresh on the Apps tab, so you can look for new versions any time. App screenshots no longer show the phone's status bar.",
             "why": [
                 "One small app to install, and every ZiiJhay app is inside: what it does, why you need it, and how to use it.",
                 "Updates in one place: the Hub checks for newer versions and shows the What's new notes before you download.",
