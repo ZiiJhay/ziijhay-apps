@@ -109,7 +109,7 @@
             "minAndroid": "8.0",
             "name": "K-Task ZJ",
             "package": "com.cjd.ktaskzj",
-            "screenshots": [],
+            "screenshots": ["https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/ktaskzj-1.png", "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/ktaskzj-2.png", "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/ktaskzj-3.png"],
             "sha256": "d53f3648d956c335f62dcb085ce5df591386e0f315c20bf76e61a444397e6c9e",
             "tagline": "Put background apps to sleep and keep your phone fast.",
             "tutorial": [
