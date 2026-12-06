@@ -3,16 +3,16 @@
         {
             "apkSizeBytes": 252476,
             "description": "ZiiJhayHatch opens ZIP files on phones that are almost out of space. A normal extractor needs room for the ZIP and for everything inside it, all at the same time. ZiiJhayHatch works the other way: as each file comes out and is checked, the ZIP itself gets smaller, so the space is freed while it works. When it is done, the ZIP is used up and all of its files are on your phone.",
-            "downloadUrl": "https://github.com/ZiiJhay/ziijhay-apps/releases/download/hatch-v0.3/ZiiJhayHatch.apk",
+            "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hatch-v0.4/ZiiJhayHatch.apk",
             "id": "ziijhayhatch",
             "minAndroid": "8.0",
             "name": "ZiiJhayHatch",
             "package": "com.cjd.spaceextract",
             "screenshots": [
-                "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/hatch-1.png",
-                "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/hatch-2.png"
+                "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/hatch-1.png",
+                "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/hatch-2.png"
             ],
-            "sha256": "b0c7aef0593d3a3dd48da60e8096cf86e197bf082398c57bda9698a3ff7a1aaa",
+            "sha256": "0438b19d8db049668ea9c748c128a2b3367fb3a8185fa02e3ef1888219afeb19",
             "tagline": "Open big ZIP files, even with almost no free space.",
             "tutorial": [
                 "Open ZiiJhayHatch. If you want to browse your folders inside the app, tap Allow on the file-access screen \u2014 or skip it and use the normal file picker.",
@@ -23,10 +23,10 @@
                 "When it is done, tap Open Folder on the Done screen to see your files.",
                 "One thing to know: while it opens, the ZIP itself slowly shrinks and is used up \u2014 that is how it saves space. If you want to keep the ZIP, turn on Keep my ZIP before you start."
             ],
-            "versionCode": 3,
-            "versionName": "0.3",
-            "video": "https://github.com/ZiiJhay/ziijhay-apps/releases/download/hatch-v0.3/ZiiJhayHatch_Ad.mp4",
-            "whatsNew": "Update announcements now pop up inside the app with what's new, and you can check for updates any time in Settings.",
+            "versionCode": 4,
+            "versionName": "0.4",
+            "video": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hatch-v0.3/ZiiJhayHatch_Ad.mp4",
+            "whatsNew": "Our GitHub home has a new name: ziijhayvfx. This update points Hatch at the new address, so update checks keep working.",
             "why": [
                 "A 60 GB game ZIP no longer needs 120 GB free. Only the largest single file inside needs room.",
                 "Made for phones with small storage: the app itself is tiny, and it keeps working in the background with a progress notification.",
@@ -37,20 +37,20 @@
         {
             "apkSizeBytes": 252480,
             "description": "ZiiJhayPack takes a game's files \u2014 the big folders inside Android/data and Android/obb \u2014 and squeezes them into one pack file. You can share that pack with a friend or keep it as your own backup. On the other phone, ZiiJhayPack puts the files back in the right folders and checks every single one, so nobody has to download the whole game again.",
-            "downloadUrl": "https://github.com/ZiiJhay/ziijhay-apps/releases/download/pack-v0.3/ZiiJhayPack.apk",
+            "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/pack-v0.4/ZiiJhayPack.apk",
             "id": "ziijhaypack",
             "minAndroid": "8.0",
             "name": "ZiiJhayPack",
             "package": "com.cjd.ziijhaypack",
             "screenshots": [
-                "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/pack-1.png",
-                "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/pack-2.png",
-                "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/pack-3.png",
-                "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/pack-4.png",
-                "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/pack-5.png",
-                "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/pack-6.png"
+                "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/pack-1.png",
+                "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/pack-2.png",
+                "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/pack-3.png",
+                "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/pack-4.png",
+                "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/pack-5.png",
+                "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/pack-6.png"
             ],
-            "sha256": "918461f2abfd99c3c7a3699344bc595b6c93117429e89eda24ddf9314ed53612",
+            "sha256": "cbb8fdcd7717c6f926ef225e56746b75a27009a34f2e9a76e97b584a0ad5b296",
             "tagline": "Pack a game's files into one shareable file \u2014 no re-downloading.",
             "tutorial": [
                 "Open ZiiJhayPack and tap Pack.",
@@ -61,10 +61,10 @@
                 "To put the files back, open the Restore tab and pick the pack. If the pack was made for a different version of the game, the app warns you first \u2014 read it before you tap Restore anyway.",
                 "For files that are already there, choose Replace or Skip \u2014 or Replace all and let it finish on its own."
             ],
-            "versionCode": 3,
-            "versionName": "0.3",
-            "video": "https://github.com/ZiiJhay/ziijhay-apps/releases/download/pack-v0.3/ZiiJhayPack_Ad.mp4",
-            "whatsNew": "Update announcements now pop up inside the app with what's new, and you can check for updates any time in Settings.",
+            "versionCode": 4,
+            "versionName": "0.4",
+            "video": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/pack-v0.3/ZiiJhayPack_Ad.mp4",
+            "whatsNew": "Our GitHub home has a new name: ziijhayvfx. This update points Pack at the new address, so update checks keep working.",
             "why": [
                 "Game data can be many gigabytes. Downloading it again is slow and eats mobile data.",
                 "Every file in a pack is checked with a fingerprint (SHA-256), so a broken or half-downloaded pack is caught before it touches your game.",
@@ -75,18 +75,18 @@
         {
             "apkSizeBytes": 158708,
             "description": "ZiiJhay Hub is the front door for all of ZiiJhay's apps. It lists every app he has made, explains what each one is for in simple words, shows a step-by-step guide for each, and keeps them up to date \u2014 when a newer version of an app comes out, the Hub shows you what is new and offers the update.",
-            "downloadUrl": "https://github.com/ZiiJhay/ziijhay-apps/releases/download/hub-v0.6/ZiiJhayHub.apk",
+            "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.7/ZiiJhayHub.apk",
             "id": "ziijhayhub",
             "minAndroid": "8.0",
             "name": "ZiiJhay Hub",
             "package": "com.cjd.ziijhayhub",
             "screenshots": [
-                "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/hub-1.png",
-                "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/hub-2.png",
-                "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/hub-3.png",
-                "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/hub-4.png"
+                "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/hub-1.png",
+                "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/hub-2.png",
+                "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/hub-3.png",
+                "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/hub-4.png"
             ],
-            "sha256": "cffd32448263d405ebba34bdcb7cd8fc381132ab376c2d18cf55a4d228639445",
+            "sha256": "f736ad3396ce0a459fd1b47e3318856be9d2ca0d8476b9c4582087088138dc86",
             "tagline": "All of ZiiJhay's apps in one place.",
             "tutorial": [
                 "Open ZiiJhay Hub and browse the app list.",
@@ -94,10 +94,10 @@
                 "Tap Install to download the app, or Open if you already have it.",
                 "When an update is ready, the app shows an Update found card \u2014 tap Download and install, or Skip for now."
             ],
-            "versionCode": 6,
-            "versionName": "0.6",
-            "video": "https://github.com/ZiiJhay/ziijhay-apps/releases/download/hub-v0.5/ZiiJhayHub_Ad.mp4",
-            "whatsNew": "Watch a short video about each app right inside its page.",
+            "versionCode": 7,
+            "versionName": "0.7",
+            "video": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.5/ZiiJhayHub_Ad.mp4",
+            "whatsNew": "Our GitHub home has a new name: ziijhayvfx. This update points the Hub at the new address, so your app list, downloads and update checks keep working.",
             "why": [
                 "One small app to install, and every ZiiJhay app is inside: what it does, why you need it, and how to use it.",
                 "Updates in one place: the Hub checks for newer versions and shows the What's new notes before you download.",
@@ -107,13 +107,17 @@
         {
             "apkSizeBytes": 170426,
             "description": "K-Task ZJ puts the apps you pick to sleep: tap Hibernate, and they stop completely \u2014 no background work, no battery drain \u2014 until you open them again. Every app carries a plain label \u2014 Recommended, No need to hibernate, or Hibernated \u2014 so you can see at a glance which apps are worth sleeping. It works three ways: with Root, with Shizuku, or with No root at all, where it taps Force stop on each app's own settings page for you, one app at a time.",
-            "downloadUrl": "https://github.com/ZiiJhay/ziijhay-apps/releases/download/ktaskzj-v0.4/KTaskZJ.apk",
+            "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/ktaskzj-v0.5/KTaskZJ.apk",
             "id": "ktaskzj",
             "minAndroid": "8.0",
             "name": "K-Task ZJ",
             "package": "com.cjd.ktaskzj",
-            "screenshots": ["https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/ktaskzj-1.png", "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/ktaskzj-2.png", "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/ktaskzj-3.png"],
-            "sha256": "d53f3648d956c335f62dcb085ce5df591386e0f315c20bf76e61a444397e6c9e",
+            "screenshots": [
+                "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/ktaskzj-1.png",
+                "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/ktaskzj-2.png",
+                "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/ktaskzj-3.png"
+            ],
+            "sha256": "cc31d1e7f0dccc51fd3cc18b49e1ebfda6ae1d145038e4266fef48f33da3a978",
             "tagline": "Put background apps to sleep and keep your phone fast.",
             "tutorial": [
                 "Open K-Task ZJ and pick the way in: Root if your phone is rooted, Shizuku if you use the Shizuku app, or No root. The app guides you through the one you pick.",
@@ -123,10 +127,10 @@
                 "To wake an app, just open it like normal. A slept app stays asleep until you do.",
                 "Long-press an app to mark it Safe so it is never slept, or to Kill it \u2014 Kill also removes it from Recents on Root and Shizuku."
             ],
-            "versionCode": 4,
-            "versionName": "0.4",
-            "video": "https://github.com/ZiiJhay/ziijhay-apps/releases/download/ktaskzj-v0.4/KTaskZJ_Ad.mp4",
-            "whatsNew": "First release \u2014 Hibernate and Kill, three ways in (Root, Shizuku, or No root), Recommended / No need / Hibernated labels for every app, and memory readings on Root and Shizuku.",
+            "versionCode": 5,
+            "versionName": "0.5",
+            "video": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/ktaskzj-v0.4/KTaskZJ_Ad.mp4",
+            "whatsNew": "Our GitHub home has a new name: ziijhayvfx. This update points K-Task ZJ at the new address, so update checks keep working.",
             "why": [
                 "Apps that keep running in the background drain your battery and eat your memory. Sleeping them stops all of that until you open them again.",
                 "No root needed: on a normal phone, K-Task ZJ opens each app's settings page and taps Force stop for you, one app at a time \u2014 the way Greenify's non-root mode works. Root and Shizuku work too, and are faster.",
@@ -135,6 +139,6 @@
             ]
         }
     ],
-    "catalogueVersion": 2,
+    "catalogueVersion": 3,
     "updated": "2026-12-06"
 }
