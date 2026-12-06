@@ -71,9 +71,9 @@
             ]
         },
         {
-            "apkSizeBytes": 150077,
+            "apkSizeBytes": 154244,
             "description": "ZiiJhay Hub is the front door for all of ZiiJhay's apps. It lists every app he has made, explains what each one is for in simple words, shows a step-by-step guide for each, and keeps them up to date \u2014 when a newer version of an app comes out, the Hub shows you what is new and offers the update.",
-            "downloadUrl": "https://github.com/ZiiJhay/ziijhay-apps/releases/download/hub-v0.3/ZiiJhayHub.apk",
+            "downloadUrl": "https://github.com/ZiiJhay/ziijhay-apps/releases/download/hub-v0.4/ZiiJhayHub.apk",
             "id": "ziijhayhub",
             "minAndroid": "8.0",
             "name": "ZiiJhay Hub",
@@ -84,7 +84,7 @@
                 "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/hub-3.png",
                 "https://raw.githubusercontent.com/ZiiJhay/ziijhay-apps/main/images/screenshots/hub-4.png"
             ],
-            "sha256": "694544b98107264dd1ea852f634f9fd79f6289f558d7894f75aff4ec9896633e",
+            "sha256": "519784fe794be70cb6e7a5d4210ef7cd585325209473ec3adcc280b917efdf8b",
             "tagline": "All of ZiiJhay's apps in one place.",
             "tutorial": [
                 "Open ZiiJhay Hub and browse the app list.",
@@ -92,16 +92,45 @@
                 "Tap Install to download the app, or Open if you already have it.",
                 "When an update is ready, the app shows an Update found card \u2014 tap Download and install, or Skip for now."
             ],
-            "versionCode": 3,
-            "versionName": "0.3",
-            "whatsNew": "A Check for updates button in Settings and a Refresh on the Apps tab, so you can look for new versions any time. App screenshots no longer show the phone's status bar.",
+            "versionCode": 4,
+            "versionName": "0.4",
+            "whatsNew": "The Hub now fetches a fresh app list every time you open it, so new apps and updates appear right away. New apps wear a NEW badge until you look at them.",
             "why": [
                 "One small app to install, and every ZiiJhay app is inside: what it does, why you need it, and how to use it.",
                 "Updates in one place: the Hub checks for newer versions and shows the What's new notes before you download.",
                 "New apps appear in the Hub automatically \u2014 no need to hunt for links."
             ]
+        },
+        {
+            "apkSizeBytes": 170426,
+            "description": "K-Task ZJ puts the apps you pick to sleep: tap Hibernate, and they stop completely \u2014 no background work, no battery drain \u2014 until you open them again. Every app carries a plain label \u2014 Recommended, No need to hibernate, or Hibernated \u2014 so you can see at a glance which apps are worth sleeping. It works three ways: with Root, with Shizuku, or with No root at all, where it taps Force stop on each app's own settings page for you, one app at a time.",
+            "downloadUrl": "https://github.com/ZiiJhay/ziijhay-apps/releases/download/ktaskzj-v0.4/KTaskZJ.apk",
+            "id": "ktaskzj",
+            "minAndroid": "8.0",
+            "name": "K-Task ZJ",
+            "package": "com.cjd.ktaskzj",
+            "screenshots": [],
+            "sha256": "d53f3648d956c335f62dcb085ce5df591386e0f315c20bf76e61a444397e6c9e",
+            "tagline": "Put background apps to sleep and keep your phone fast.",
+            "tutorial": [
+                "Open K-Task ZJ and pick the way in: Root if your phone is rooted, Shizuku if you use the Shizuku app, or No root. The app guides you through the one you pick.",
+                "Look at the Apps tab. Apps labelled Recommended are the ones worth sleeping; apps labelled Hibernated are already asleep.",
+                "Tap the switch on each app you want to sleep \u2014 or tap Select all \u2014 then tap Hibernate in the bar at the bottom.",
+                "In No root mode, your screen flips through the apps' settings pages by itself. Please do not touch the phone until it finishes.",
+                "To wake an app, just open it like normal. A slept app stays asleep until you do.",
+                "Long-press an app to mark it Safe so it is never slept, or to Kill it \u2014 Kill also removes it from Recents on Root and Shizuku."
+            ],
+            "versionCode": 4,
+            "versionName": "0.4",
+            "whatsNew": "First release \u2014 Hibernate and Kill, three ways in (Root, Shizuku, or No root), Recommended / No need / Hibernated labels for every app, and memory readings on Root and Shizuku.",
+            "why": [
+                "Apps that keep running in the background drain your battery and eat your memory. Sleeping them stops all of that until you open them again.",
+                "No root needed: on a normal phone, K-Task ZJ opens each app's settings page and taps Force stop for you, one app at a time \u2014 the way Greenify's non-root mode works. Root and Shizuku work too, and are faster.",
+                "Honest labels for every app \u2014 Recommended, No need to hibernate, or Hibernated \u2014 read from what your phone itself reports, never guessed. With Root or Shizuku it also shows how much memory each running app is using.",
+                "A Safe list keeps the apps you choose \u2014 your launcher, clock and messaging apps \u2014 from ever being put to sleep by accident."
+            ]
         }
     ],
-    "catalogueVersion": 1,
-    "updated": "2026-12-05"
+    "catalogueVersion": 2,
+    "updated": "2026-12-06"
 }
