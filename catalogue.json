@@ -25,6 +25,7 @@
             ],
             "versionCode": 3,
             "versionName": "0.3",
+            "video": "https://github.com/ZiiJhay/ziijhay-apps/releases/download/hatch-v0.3/ZiiJhayHatch_Ad.mp4",
             "whatsNew": "Update announcements now pop up inside the app with what's new, and you can check for updates any time in Settings.",
             "why": [
                 "A 60 GB game ZIP no longer needs 120 GB free. Only the largest single file inside needs room.",
@@ -62,6 +63,7 @@
             ],
             "versionCode": 3,
             "versionName": "0.3",
+            "video": "https://github.com/ZiiJhay/ziijhay-apps/releases/download/pack-v0.3/ZiiJhayPack_Ad.mp4",
             "whatsNew": "Update announcements now pop up inside the app with what's new, and you can check for updates any time in Settings.",
             "why": [
                 "Game data can be many gigabytes. Downloading it again is slow and eats mobile data.",
@@ -94,6 +96,7 @@
             ],
             "versionCode": 5,
             "versionName": "0.5",
+            "video": "https://github.com/ZiiJhay/ziijhay-apps/releases/download/hub-v0.5/ZiiJhayHub_Ad.mp4",
             "whatsNew": "Adds the K-Task ZJ icon inside the Hub.",
             "why": [
                 "One small app to install, and every ZiiJhay app is inside: what it does, why you need it, and how to use it.",
@@ -122,6 +125,7 @@
             ],
             "versionCode": 4,
             "versionName": "0.4",
+            "video": "https://github.com/ZiiJhay/ziijhay-apps/releases/download/ktaskzj-v0.4/KTaskZJ_Ad.mp4",
             "whatsNew": "First release \u2014 Hibernate and Kill, three ways in (Root, Shizuku, or No root), Recommended / No need / Hibernated labels for every app, and memory readings on Root and Shizuku.",
             "why": [
                 "Apps that keep running in the background drain your battery and eat your memory. Sleeping them stops all of that until you open them again.",
